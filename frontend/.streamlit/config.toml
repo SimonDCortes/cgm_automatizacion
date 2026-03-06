@@ -1,0 +1,12 @@
+[theme]
+# Paleta de marca CGM
+# Purpura Energico  #915BD8
+# Avena             #FDFAF7
+# Purpura Profundo  #2C2039
+# Amarillo Solar    #F6FF72
+
+primaryColor        = "#915BD8"   # Purpura Energico — botones, links, sliders activos
+backgroundColor     = "#FDFAF7"   # Avena — fondo principal
+secondaryBackgroundColor = "#EDE8E0"  # Avena oscurecida — sidebar y cards
+textColor           = "#2C2039"   # Purpura Profundo — texto principal
+font                = "sans serif"
